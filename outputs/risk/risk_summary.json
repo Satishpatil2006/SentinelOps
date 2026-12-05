@@ -1,0 +1,10 @@
+{
+    "total_machines": 2000,
+    "average_risk_score": 19.8,
+    "risk_distribution": {
+        "Low": 1462,
+        "Medium": 427,
+        "High": 37,
+        "Critical": 74
+    }
+}

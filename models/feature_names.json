@@ -1,0 +1,10 @@
+[
+    "numerical__Air temperature [K]",
+    "numerical__Process temperature [K]",
+    "numerical__Rotational speed [rpm]",
+    "numerical__Torque [Nm]",
+    "numerical__Tool wear [min]",
+    "categorical__Type_H",
+    "categorical__Type_L",
+    "categorical__Type_M"
+]
